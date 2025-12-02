@@ -162,7 +162,7 @@ const onClickAbout = () => {
     document.querySelector('.homePageButtons').classList.add("hidden");
     // משנה את התמונה של הכפתור העליון
     document.querySelector('.topButton').classList.add("aboutPageBtn");
-    document.querySelector('.topButton').setAttribute("src", "../assets/images/grapics/home-page/right-arrow.svg");
+    document.querySelector('.topButton').setAttribute("src", "assets/images/grapics/home-page/right-arrow.svg");
     strcurrentPage = "aboutPage";
 }
 
@@ -179,7 +179,7 @@ const onClickSearch = () => {
                 document.querySelector(`.practicePage .${strClickedPracticeQuestion} div`).classList.remove("wrongAnswer");
             }
             document.querySelector(`.${QUESTIONS[currentQuestion][`correctAns`]} div`).classList.remove("correctAnswer");
-            document.querySelector(`.practiceQuestionSqure${strClickedPracticeQuestion.slice(3)}`).setAttribute("src", "../assets/images/grapics/practice/answer-squre-unmarked.svg");
+            document.querySelector(`.practiceQuestionSqure${strClickedPracticeQuestion.slice(3)}`).setAttribute("src", "assets/images/grapics/practice/answer-squre-unmarked.svg");
         }
         // משנה צבע של כפתור בדיקה ושל ריבועי התשובות
         document.querySelector(`.practiceBottomButton`).classList.remove(objMedsShelfsColors[strCurrentMedType][0]);
@@ -187,7 +187,7 @@ const onClickSearch = () => {
             document.querySelector(`.ans${i} img`).classList.remove(objMedsShelfsColors[strCurrentMedType][0]);
         }
         // משנה חזרה כפתור בדיקה
-        document.querySelector(`.practiceBottomButton`).setAttribute("src", "../assets/images/grapics/practice/check_button.svg");
+        document.querySelector(`.practiceBottomButton`).setAttribute("src", "assets/images/grapics/practice/check_button.svg");
         currentQuestion = 0;
         creatMedShelfs();
     } else if (strcurrentPage === "examPrePage" || strcurrentPage === "endOfTest") {
@@ -274,7 +274,7 @@ const creatMedID = (event) => {
         document.querySelector('.dropDown').style.pointerEvents = "none";
     }
     // משנה כפתור עליון
-    document.querySelector('.topButton').setAttribute("src", "../assets/images/grapics/home-page/right-arrow.svg");
+    document.querySelector('.topButton').setAttribute("src", "assets/images/grapics/home-page/right-arrow.svg");
     // מחזיר מאזיני לחיצה, מאתחל גלילה ומוחק תעודות זהות קודמות
     document.querySelector('.medicineId').style.pointerEvents = "all";
     document.querySelector('.medicineId').innerHTML = "";
@@ -320,7 +320,7 @@ const creatMedShelfs = (event) => {
         document.querySelector('.medicineId').classList.add("hidden");
         document.querySelector(`.title`).classList.remove("titelMedId");
         // משנה את הכפתור העליון ושם לו מאזין  
-        document.querySelector('.topButton').setAttribute("src", "../assets/images/grapics/home-page/search-button.svg");
+        document.querySelector('.topButton').setAttribute("src", "assets/images/grapics/home-page/search-button.svg");
         document.querySelector('.topButton').removeEventListener("click", creatMedShelfs);
         // משנה צבע של הגל והכפתור
         if (strMedTypeFromSearch !== undefined) {
@@ -334,7 +334,7 @@ const creatMedShelfs = (event) => {
         // משנה מאפיינים של כותרת
         document.querySelector(`.titleConeiner`).classList.remove("titleContainerPractice");
         // משנה גל וכפתור עליון
-        document.querySelector('.topButton').setAttribute("src", "../assets/images/grapics/home-page/search-button.svg");
+        document.querySelector('.topButton').setAttribute("src", "assets/images/grapics/home-page/search-button.svg");
         document.querySelector('.topButton').classList.remove("topButtonPractice");
         // מעלים דמות ושאלה
         document.querySelector('.practicePage').classList.add("hidden");
@@ -342,7 +342,7 @@ const creatMedShelfs = (event) => {
         document.querySelector(`.practiceBottomButton`).classList.remove(objMedsShelfsColors[strCurrentMedType][0]);
         document.querySelector(`.practiceRightAnswersConteiner`).classList.remove(objMedsShelfsColors[strCurrentMedType][0]);
         // מחליף תמונה של כפתור סיום לכפתור בדיקה
-        document.querySelector(`.practiceBottomButton`).setAttribute("src", "../assets/images/grapics/practice/check_button.svg");
+        document.querySelector(`.practiceBottomButton`).setAttribute("src", "assets/images/grapics/practice/check_button.svg");
         // מעלים שאלות ומראה תשובות נכונות
         document.querySelector(`.practiceRightAnswersConteiner`).classList.add("hidden");
         document.querySelector(`.answersContainer`).classList.remove("hidden");
@@ -388,10 +388,10 @@ const controlShelfsDropDown = (event) => {
     
     // Close shelf if it is already open
     if (isOpen) {
-        downButton.setAttribute("src", "../assets/images/grapics/med-shelfs/down-button.svg");
+        downButton.setAttribute("src", "assets/images/grapics/med-shelfs/down-button.svg");
         document.querySelector(`.${strCurrentMedType}Shelf > .${strChosenShelf}dropDown`).classList.add("hidden");
     } else { 
-        downButton.setAttribute("src", "../assets/images/grapics/med-shelfs/up-button.svg");
+        downButton.setAttribute("src", "assets/images/grapics/med-shelfs/up-button.svg");
         document.querySelector(`.${strCurrentMedType}Shelf > .${strChosenShelf}dropDown`).classList.remove("hidden");
     }
 
@@ -424,10 +424,10 @@ const controlInnerShelfsDropDown = (event) => {
 
     // Close shelf if it is already open
     if (isOpen) {
-        downButton.setAttribute("src", "../assets/images/grapics/med-shelfs/down-button.svg");
+        downButton.setAttribute("src", "assets/images/grapics/med-shelfs/down-button.svg");
         document.querySelector(`.${strCurrentMedType}Shelf > .${strChosenShelf}dropDown`).classList.add("hidden");
     } else { 
-        downButton.setAttribute("src", "../assets/images/grapics/med-shelfs/up-button.svg");
+        downButton.setAttribute("src", "assets/images/grapics/med-shelfs/up-button.svg");
         document.querySelector(`.${strCurrentMedType}Shelf > .${strChosenShelf}dropDown`).classList.remove("hidden");
     }
 
@@ -452,7 +452,7 @@ const sendToHomePage = () => {
         document.querySelector('.medicineId').classList.add("hidden");
         document.querySelector(`.title`).classList.remove("titelMedId");
         // משנה כפתור חץ לחיפוש ומוריד ממנו מאזין
-        document.querySelector('.topButton').setAttribute("src", "../assets/images/grapics/home-page/search-button.svg");
+        document.querySelector('.topButton').setAttribute("src", "assets/images/grapics/home-page/search-button.svg");
         document.querySelector('.topButton').removeEventListener("click", sendToHomePage);
     } else if (strcurrentPage === "medShelf") {
         // מעלים מדפים, סמלים בכותרת וכפתורים למטה
@@ -466,15 +466,15 @@ const sendToHomePage = () => {
         // מעלים דף התחלת מבחן, ומשנה כפתור עליו לחיפוש 
         document.querySelector(`.examPage`).classList.add("hidden");
         document.querySelector(`.beforeExamPage`).classList.add("hidden");
-        document.querySelector('.topButton').setAttribute("src", "../assets/images/grapics/home-page/search-button.svg");
+        document.querySelector('.topButton').setAttribute("src", "assets/images/grapics/home-page/search-button.svg");
     } else if (strcurrentPage === "endOfTest") {
         // מעלים דף סיום מבחן, ומשנה כפתור עליו לחיפוש 
         document.querySelector(`.afterExamPage`).classList.add("hidden");
-        document.querySelector('.topButton').setAttribute("src", "../assets/images/grapics/home-page/search-button.svg");
+        document.querySelector('.topButton').setAttribute("src", "assets/images/grapics/home-page/search-button.svg");
     } else {
         // מעלים דף אודות, ומשנה כפתור עליו לחיפוש 
         document.querySelector('.aboutPage').classList.add("hidden");
-        document.querySelector('.topButton').setAttribute("src", "../assets/images/grapics/home-page/search-button.svg");
+        document.querySelector('.topButton').setAttribute("src", "assets/images/grapics/home-page/search-button.svg");
     }
     // משנה כותרת, מראה דף בית וכפתור אודות 
     document.querySelector(`.title`).innerHTML = "המענה הפיקודי";

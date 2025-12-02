@@ -79,8 +79,8 @@ const onClickPractice  = () => {
         document.querySelector(`.titleConeiner`).classList.add("titleContainerPractice");
         document.querySelector(`.title`).innerHTML = "תרגול";
         // משנה גל וכפתור עליון
-        document.querySelector('.wave').setAttribute("src", "../assets/images/grapics/practice/practice-wave.svg");
-        document.querySelector('.topButton').setAttribute("src", "../assets/images/grapics/home-page/right-arrow.svg");
+        document.querySelector('.wave').setAttribute("src", "assets/images/grapics/practice/practice-wave.svg");
+        document.querySelector('.topButton').setAttribute("src", "assets/images/grapics/home-page/right-arrow.svg");
         document.querySelector('.topButton').classList.add("topButtonPractice");
         // מראה דמות ושאלה
         document.querySelector('.practicePage').classList.remove("hidden");
@@ -105,10 +105,10 @@ const onClickAnswer = (event) => {
     if (strcurrentPage === "practicePage") {
         // מוריד סימונים קודמים
         for (let i = 1; i <= 4; i++) {
-            document.querySelector(`.ans${i} img`).setAttribute("src", "../assets/images/grapics/practice/answer-squre-unmarked.svg");
+            document.querySelector(`.ans${i} img`).setAttribute("src", "assets/images/grapics/practice/answer-squre-unmarked.svg");
         }
         // משנה תמונה של תשובה למסומנת
-        document.querySelector(`.practiceQuestionSqure${strClickedPracticeQuestion.slice(3)}`).setAttribute("src", "../assets/images/grapics/practice/answer-squre-marked.svg");
+        document.querySelector(`.practiceQuestionSqure${strClickedPracticeQuestion.slice(3)}`).setAttribute("src", "assets/images/grapics/practice/answer-squre-marked.svg");
         // משנה צבע של כפתור בדיקה ושם עליו מאזין
         document.querySelector(`.practiceBottomButton`).classList.remove("gray");
         document.querySelector(`.practiceBottomButton`).classList.add(objMedsShelfsColors[strCurrentMedType][0]);
@@ -127,10 +127,10 @@ const onClickAnswer = (event) => {
         } else {
             // מוריד סימונים קודמים
             for (let i = 1; i <= 4; i++) {
-                document.querySelector(`.examQuestionContainer .ans${i} img`).setAttribute("src", "../assets/images/grapics/practice/answer-squre-unmarked.svg");
+                document.querySelector(`.examQuestionContainer .ans${i} img`).setAttribute("src", "assets/images/grapics/practice/answer-squre-unmarked.svg");
             }
             // משנה תמונה של תשובה למסומנת
-            document.querySelector(`.examQuestionSqure${strClickedPracticeQuestion.slice(3)}`).setAttribute("src", "../assets/images/grapics/practice/answer-squre-marked.svg");
+            document.querySelector(`.examQuestionSqure${strClickedPracticeQuestion.slice(3)}`).setAttribute("src", "assets/images/grapics/practice/answer-squre-marked.svg");
         }
         arrExamChosenAnswer[currentTestQuestion] = strClickedPracticeQuestion;
         // בודק אם כול השאלות נענו
@@ -158,7 +158,7 @@ const onClickAnswer = (event) => {
 Description: */
 const onClickPracticeCheck = () => {
     // בלחיצה על המשך
-    if (document.querySelector(`.practiceBottomButton`).getAttribute("src") === "../assets/images/grapics/practice/practice_continue_button.svg") {
+    if (document.querySelector(`.practiceBottomButton`).getAttribute("src") === "assets/images/grapics/practice/practice_continue_button.svg") {
         // משנה צבע של כפתור בדיקה
         document.querySelector(`.practiceBottomButton`).classList.remove(objMedsShelfsColors[strCurrentMedType][0]);
         for (let i = 1; i <= 4; i++) {
@@ -169,13 +169,13 @@ const onClickPracticeCheck = () => {
             document.querySelector(`.${strClickedPracticeQuestion} div`).classList.remove("wrongAnswer");
         }
         document.querySelector(`.${QUESTIONS[currentQuestion][`correctAns`]} div`).classList.remove("correctAnswer");
-        document.querySelector(`.practiceQuestionSqure${strClickedPracticeQuestion.slice(3)}`).setAttribute("src", "../assets/images/grapics/practice/answer-squre-unmarked.svg");
+        document.querySelector(`.practiceQuestionSqure${strClickedPracticeQuestion.slice(3)}`).setAttribute("src", "assets/images/grapics/practice/answer-squre-unmarked.svg");
         // משנה חזרה כפתור בדיקה
-        document.querySelector(`.practiceBottomButton`).setAttribute("src", "../assets/images/grapics/practice/check_button.svg");
+        document.querySelector(`.practiceBottomButton`).setAttribute("src", "assets/images/grapics/practice/check_button.svg");
         // משנה שאלה נוכחית ושולח לפונקציה שיוצרת שאלה
         currentQuestion++;
         onClickPractice();
-    } else if (document.querySelector(`.practiceBottomButton`).getAttribute("src") === "../assets/images/grapics/practice/check_button.svg") { //בלחיצה על בדיקה
+    } else if (document.querySelector(`.practiceBottomButton`).getAttribute("src") === "assets/images/grapics/practice/check_button.svg") { //בלחיצה על בדיקה
         // מוריד מאזינים מהתשובות
         // משנה צבע של הריבועי תשובות, מכניס תשובות ושם עליהם מאזין
         for (let i = 1; i <= 4; i++) {
@@ -190,7 +190,7 @@ const onClickPracticeCheck = () => {
         // מסמן תשובה נכונה בירוק
         document.querySelector(`.${QUESTIONS[currentQuestion][`correctAns`]} div`).classList.add("correctAnswer");
         // משנה כפתור בדיקה להמשך 
-        document.querySelector(`.practiceBottomButton`).setAttribute("src", "../assets/images/grapics/practice/practice_continue_button.svg");
+        document.querySelector(`.practiceBottomButton`).setAttribute("src", "assets/images/grapics/practice/practice_continue_button.svg");
     } else {
         nPracticeCorrectAnswer = 0;
         currentQuestion = 0;
@@ -212,7 +212,7 @@ const endofPractice = () => {
     document.querySelector(`.practiceBottomButton`).classList.add(objMedsShelfsColors[strCurrentMedType][0]);
     document.querySelector(`.practiceRightAnswersConteiner`).classList.add(objMedsShelfsColors[strCurrentMedType][0]);
     // מחליף תמונה של כפתור בדיקה לכפתור סיום
-    document.querySelector(`.practiceBottomButton`).setAttribute("src", "../assets/images/grapics/practice/endPracticeButton.svg");
+    document.querySelector(`.practiceBottomButton`).setAttribute("src", "assets/images/grapics/practice/endPracticeButton.svg");
 }
 
 /* onClickExam
@@ -234,7 +234,7 @@ const onClickExam = () => {
     // משנה מאפיינים של כותרת
     document.querySelector(`.title`).innerHTML = "מבחן";
     // כפתור עליון
-    document.querySelector('.topButton').setAttribute("src", "../assets/images/grapics/home-page/right-arrow.svg");
+    document.querySelector('.topButton').setAttribute("src", "assets/images/grapics/home-page/right-arrow.svg");
     // מראה דף לפני מבחן
     document.querySelector(`.examPage`).classList.remove("hidden");
     document.querySelector(`.beforeExamPage`).classList.remove("hidden");  
@@ -291,7 +291,7 @@ const startExam = (event) => {
         // מראה מבחן
         document.querySelector(`.examQuestionContainer`).classList.remove("hidden"); 
         // משנה גל, מעלים כפתור עליון
-        document.querySelector('.wave').setAttribute("src", "../assets/images/grapics/test/test-wave.svg");
+        document.querySelector('.wave').setAttribute("src", "assets/images/grapics/test/test-wave.svg");
         document.querySelector('.topButton').classList.add("hidden");
         strcurrentPage = "examQuestion";
         formerTestQuestion = currentTestQuestion;
@@ -299,7 +299,7 @@ const startExam = (event) => {
         document.querySelector(`.false`).style.backgroundColor = "white";
         document.querySelector(`.true`).style.backgroundColor = "white";
         for (let i = 1; i <= 4; i++) {
-            document.querySelector(`.examQuestionContainer .ans${i} img`).setAttribute("src", "../assets/images/grapics/practice/answer-squre-unmarked.svg");
+            document.querySelector(`.examQuestionContainer .ans${i} img`).setAttribute("src", "assets/images/grapics/practice/answer-squre-unmarked.svg");
         }
     } else {
         if (arrExamChosenAnswer[formerTestQuestion] === undefined) {
@@ -352,11 +352,11 @@ const startExam = (event) => {
         } else {
             // מוריד סימונים קודמים
             for (let i = 1; i <= 4; i++) {
-                document.querySelector(`.examQuestionContainer .ans${i} img`).setAttribute("src", "../assets/images/grapics/practice/answer-squre-unmarked.svg");
+                document.querySelector(`.examQuestionContainer .ans${i} img`).setAttribute("src", "assets/images/grapics/practice/answer-squre-unmarked.svg");
             }
             if (arrExamChosenAnswer[currentTestQuestion] !== undefined) {
                 // משנה תמונה של תשובה למסומנת
-                document.querySelector(`.examQuestionSqure${arrExamChosenAnswer[currentTestQuestion].slice(3)}`).setAttribute("src", "../assets/images/grapics/practice/answer-squre-marked.svg");
+                document.querySelector(`.examQuestionSqure${arrExamChosenAnswer[currentTestQuestion].slice(3)}`).setAttribute("src", "assets/images/grapics/practice/answer-squre-marked.svg");
             }
         }
     }
@@ -437,7 +437,7 @@ const endOfTest = () => {
         document.querySelector(`.answersContainers .${arrExamQuestions[formerTestQuestion]["correctAns"]} div`).classList.remove("correctAnswer");
         document.querySelector(`.${arrExamQuestions[currentTestQuestion].type}`).classList.add("hidden");
         // משנה כפתור סיום להגש
-        document.querySelector('.examSubmit').setAttribute("src", "../assets/images/grapics/test/submit-button.svg");
+        document.querySelector('.examSubmit').setAttribute("src", "assets/images/grapics/test/submit-button.svg");
     } else {
         // עוצר טיימר
         clearInterval(examTimer)
@@ -461,10 +461,10 @@ const endOfTest = () => {
         // נותן משוב ויוזאלי לפי הציון
         if (nGrade < PASSING_GRADE) {
             document.querySelector(`.examVerbalGrade`).innerHTML = "לא נורא אולי פעם הבאה";
-            document.querySelector('.ExamgradeConteiner').style.backgroundImage = `url("../assets/images/grapics/test/sad-smiley-face.svg")`;
+            document.querySelector('.ExamgradeConteiner').style.backgroundImage = `url("assets/images/grapics/test/sad-smiley-face.svg")`;
         } else {
             document.querySelector(`.examVerbalGrade`).innerHTML = "כל הכבוד";
-            document.querySelector('.ExamgradeConteiner').style.backgroundImage = `url("../assets/images/grapics/test/happy-smiley-face.svg")`;
+            document.querySelector('.ExamgradeConteiner').style.backgroundImage = `url("assets/images/grapics/test/happy-smiley-face.svg")`;
         }
         // שומר תאריך ושעה
         let date = new Date();
@@ -483,8 +483,8 @@ const endOfTest = () => {
     document.querySelector(`.examQuestionContainer`).classList.add("hidden");
     document.querySelector(`.afterExamPage`).classList.remove("hidden");
     // משנה גל ומראה כפתור חזור
-    document.querySelector('.wave').setAttribute("src", "../assets/images/grapics/home-page/opening-wave.svg");
-    document.querySelector('.topButton').setAttribute("src", "../assets/images/grapics/home-page/right-arrow.svg");
+    document.querySelector('.wave').setAttribute("src", "assets/images/grapics/home-page/opening-wave.svg");
+    document.querySelector('.topButton').setAttribute("src", "assets/images/grapics/home-page/right-arrow.svg");
     document.querySelector(`.topButton`).classList.remove("hidden");
 }
 
@@ -496,10 +496,10 @@ const reviewTest = (event) => {
     // document.querySelector(`.examQuestionContainer`).classList.remove("hidden");
     document.querySelector(`.afterExamPage`).classList.add("hidden");
     // משנה גל ומעלים כפתור חזור
-    document.querySelector('.wave').setAttribute("src", "../assets/images/grapics/test/test-wave.svg");
+    document.querySelector('.wave').setAttribute("src", "assets/images/grapics/test/test-wave.svg");
     document.querySelector(`.topButton`).classList.add("hidden");
     // משנה כפתור הגש לסיום
-    document.querySelector('.examSubmit').setAttribute("src", "../assets/images/grapics/test/test-review-end-button.svg");
+    document.querySelector('.examSubmit').setAttribute("src", "assets/images/grapics/test/test-review-end-button.svg");
     strcurrentPage = "reviewTest";
     currentTestQuestion = 0;
     startExam();

@@ -1,24 +1,24 @@
 @font-face {
     font-family: segoeu;
-    src: url("../assets/fonts/segoeui.ttf");
+    src: url("assets/fonts/segoeui.ttf");
     font-weight: 100;
 }
 
 @font-face {
     font-family: segoeu;
-    src: url("../assets/fonts/seguisb.ttf");
+    src: url("assets/fonts/seguisb.ttf");
     font-weight: 500;
 }
 
 @font-face {
     font-family: segoeu;
-    src: url("../assets/fonts/segoeuib.ttf");
+    src: url("assets/fonts/segoeuib.ttf");
     font-weight: 800;
 }
 
 @font-face {
     font-family: heebo;
-    src: url("../assets/fonts/heebo.regular.ttf");
+    src: url("assets/fonts/heebo.regular.ttf");
     /* font-weight: 800; */
 }
 
@@ -111,7 +111,7 @@ body {
 .note-container {
     position: relative;
     /* top: -3%; */
-    background-image: url(../assets/images/note2-Photoroom.png);
+    background-image: url(assets/images/note2-Photoroom.png);
     background-repeat: no-repeat;
     background-size: 100% 100%;
     width: 140%;
@@ -127,7 +127,7 @@ body {
     rotate: 5deg;
 }
 .text-screen {
-    /* background-image: url("../assets/images/note2-Photoroom.png");
+    /* background-image: url("assets/images/note2-Photoroom.png");
     background-repeat: no-repeat;
     background-size: 100% 100%; */
     padding: 6% 29% 15%;
@@ -410,28 +410,28 @@ body {
 }
 
 .blueCard {
-    background-image: url("../assets/images/cards/Asset\ 7.svg");
+    background-image: url("assets/images/cards/Asset\ 7.svg");
     background-repeat: no-repeat;
     background-size: 100% 100%;
 }
 
 .orangeCard {
-    /* background-image: url("../assets/images/cards/Asset\ 8.svg"); */
-    background-image: url("../assets/images/cards/Asset\ 11.svg");
+    /* background-image: url("assets/images/cards/Asset\ 8.svg"); */
+    background-image: url("assets/images/cards/Asset\ 11.svg");
 
     background-repeat: no-repeat;
     background-size: 100% 100%;
 }
 
 .yellowCard {
-    background-image: url("../assets/images/cards/Asset\ 10.svg");
+    background-image: url("assets/images/cards/Asset\ 10.svg");
     background-size: 100% 100%;
     background-repeat: no-repeat;
 }
 
 .pinkCard {
-    /* background-image: url("../assets/images/cards/Asset\ 11.svg"); */
-    background-image: url("../assets/images/cards/Asset\ 8.svg");
+    /* background-image: url("assets/images/cards/Asset\ 11.svg"); */
+    background-image: url("assets/images/cards/Asset\ 8.svg");
 
     background-size: 100% 100%;
     background-repeat: no-repeat;
@@ -726,7 +726,7 @@ td {
     position: relative;
 }
 
-.searchButton[src="../assets/images/grapics/home-page/search-button.svg"] {
+.searchButton[src="assets/images/grapics/home-page/search-button.svg"] {
     display: none;
     pointer-events: none;
 }
